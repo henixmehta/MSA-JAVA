@@ -1,0 +1,6 @@
+com\mycompany\dockertest1\service\ExampleService.class
+com\mycompany\dockertest1\config\CrossOriginResourceSharingFilter.class
+com\mycompany\dockertest1\config\Producers.class
+com\mycompany\dockertest1\service\HealthCheckService.class
+com\mycompany\dockertest1\service\package-info.class
+com\mycompany\dockertest1\config\BootStrap.class

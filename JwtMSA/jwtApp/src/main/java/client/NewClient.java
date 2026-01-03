@@ -1,0 +1,45 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Interface.java to edit this template
+ */
+package client;
+
+import jakarta.annotation.security.RolesAllowed;
+import jakarta.ws.rs.GET;
+import jakarta.ws.rs.Path;
+import jakarta.ws.rs.Produces;
+import jakarta.ws.rs.core.MediaType;
+import jakarta.ws.rs.core.Response;
+import java.util.List;
+import org.eclipse.microprofile.config.Config;
+import org.eclipse.microprofile.config.ConfigProvider;
+import org.eclipse.microprofile.rest.client.annotation.ClientHeaderParam;
+import org.eclipse.microprofile.rest.client.inject.RegisterRestClient;
+
+/**
+ *
+ * @author Henil
+ */
+@RegisterRestClient(configKey = "myclient")
+public interface NewClient {
+
+    @GET
+    @Path("/test")
+    @ClientHeaderParam(name = "Authorization", value = "{getToken}")
+    @RolesAllowed("admin")
+    @Produces(MediaType.APPLICATION_JSON)
+    public Response get();
+
+    @GET
+    @Path("/getDoctor")
+    @ClientHeaderParam(name = "Authorization", value = "{getToken}")
+    @RolesAllowed("admin")
+    @Produces(MediaType.APPLICATION_JSON)
+    public Response getDoctor();
+
+    default String getToken() {
+        Config config = ConfigProvider.getConfig();
+        String token = "Bearer " + config.getValue("jwt", String.class);
+        return token;
+    }
+}

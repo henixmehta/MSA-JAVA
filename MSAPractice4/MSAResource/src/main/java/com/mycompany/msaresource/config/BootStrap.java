@@ -1,0 +1,11 @@
+package com.mycompany.msaresource.config;
+import jakarta.annotation.security.DeclareRoles;
+import jakarta.ws.rs.ApplicationPath;
+import org.eclipse.microprofile.auth.LoginConfig;
+
+@LoginConfig(authMethod = "MP-JWT")
+@SuppressWarnings({"EmptyClass", "SuppressionAnnotation"})
+@DeclareRoles({"chief","admin"})
+@ApplicationPath("rest")
+public class BootStrap extends jakarta.ws.rs.core.Application {
+}

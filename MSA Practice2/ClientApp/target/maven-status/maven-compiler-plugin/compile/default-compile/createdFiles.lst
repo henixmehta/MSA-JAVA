@@ -1,0 +1,10 @@
+com\mycompany\clientapp\config\Producers.class
+com\mycompany\clientapp\service\package-info.class
+com\mycompany\clientapp\service\ExampleService.class
+client\NewClient.class
+com\mycompany\clientapp\service\HealthCheckService.class
+servlet\NewServlet.class
+com\mycompany\clientapp\config\BootStrap.class
+com\mycompany\clientapp\config\CrossOriginResourceSharingFilter.class
+entity\AutherTable.class
+entity\BookTable.class

@@ -1,0 +1,13 @@
+com\mycompany\resourceapp\service\HealthCheckService.class
+ejb\BookBean.class
+ejb\AutherBeanLocal.class
+service\AuthService.class
+com\mycompany\resourceapp\config\CrossOriginResourceSharingFilter.class
+com\mycompany\resourceapp\config\BootStrap.class
+com\mycompany\resourceapp\service\package-info.class
+entity\BookTable.class
+com\mycompany\resourceapp\config\Producers.class
+ejb\BookBeanLocal.class
+ejb\AutherBean.class
+com\mycompany\resourceapp\service\ExampleService.class
+entity\AutherTable.class

@@ -1,0 +1,2 @@
+#!/bin/sh
+docker logs DockerTest1 -f

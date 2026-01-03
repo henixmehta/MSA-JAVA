@@ -1,0 +1,11 @@
+entity\Destrict.class
+entity\Land.class
+ejb\ReportBeanLocal.class
+entity\Village.class
+ejb\ReportBean.class
+com\mycompany\serverapp\config\CrossOriginResourceSharingFilter.class
+com\mycompany\serverapp\service\HealthCheckService.class
+com\mycompany\serverapp\config\BootStrap.class
+com\mycompany\serverapp\config\Producers.class
+com\mycompany\serverapp\service\package-info.class
+com\mycompany\serverapp\service\ExampleService.class

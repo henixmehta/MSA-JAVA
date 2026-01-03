@@ -1,0 +1,6 @@
+com\mycompany\msaapp\config\CrossOriginResourceSharingFilter.class
+com\mycompany\msaapp\config\BootStrap.class
+com\mycompany\msaapp\config\Producers.class
+com\mycompany\msaapp\service\package-info.class
+com\mycompany\msaapp\service\HealthCheckService.class
+com\mycompany\msaapp\service\ExampleService.class

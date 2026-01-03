@@ -1,0 +1,5 @@
+#!/bin/sh
+mvn clean package
+docker build -t henil200323/jwtResource .
+docker rm -f jwtResource 2>/dev/null || true
+docker run -it --name jwtResource -p 8080:8080 --name jwtResource henil200323/jwtResource

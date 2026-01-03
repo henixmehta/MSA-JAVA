@@ -1,0 +1,12 @@
+com\mycompany\clientapp\config\Producers.class
+entity\Destrict.class
+entity\Land.class
+client\NewClient.class
+servlet\ReportServlet.class
+com\mycompany\clientapp\config\CrossOriginResourceSharingFilter.class
+entity\Village.class
+servlet\ReportServlet$1.class
+com\mycompany\clientapp\service\package-info.class
+com\mycompany\clientapp\service\ExampleService.class
+com\mycompany\clientapp\service\HealthCheckService.class
+com\mycompany\clientapp\config\BootStrap.class

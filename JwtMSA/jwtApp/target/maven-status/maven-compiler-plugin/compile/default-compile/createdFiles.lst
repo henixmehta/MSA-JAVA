@@ -1,0 +1,8 @@
+com\mycompany\jwtapp\service\ExampleService.class
+client\NewClient.class
+servlet\NewServlet.class
+com\mycompany\jwtapp\config\Producers.class
+com\mycompany\jwtapp\service\package-info.class
+com\mycompany\jwtapp\config\BootStrap.class
+com\mycompany\jwtapp\config\CrossOriginResourceSharingFilter.class
+com\mycompany\jwtapp\service\HealthCheckService.class

@@ -1,0 +1,5 @@
+#!/bin/sh
+mvn clean package
+docker build -t henil200323/jwtApp .
+docker rm -f jwtApp 2>/dev/null || true
+docker run -it --name jwtApp -p 8080:8080 --name jwtApp henil200323/jwtApp
